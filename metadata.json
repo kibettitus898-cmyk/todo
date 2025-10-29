@@ -1,0 +1,5 @@
+{
+  "name": "Copy of React To-Do List",
+  "description": "A client-side to-do list application built with React and Tailwind CSS. Tasks are saved in the browser's local storage to persist across sessions.",
+  "requestFramePermissions": []
+}
